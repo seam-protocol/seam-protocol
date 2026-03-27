@@ -2,7 +2,7 @@
 # NOTE: program is NOT in the workspace — it's built independently via
 # `cargo build-sbf` which has its own build process. Including it here
 # would cause Cargo feature unification issues between the program and CLI.
-members = ["common", "cli"]
+members = ["program/common", "cli"]
 exclude = ["program"]
 resolver = "2"
 
