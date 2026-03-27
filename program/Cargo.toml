@@ -15,7 +15,7 @@ program-id = "SEAMoEpc4YkQM8cajQnWT85NMx3AajQW5dPNJKkoDfM"
 pinocchio = { version = "0.10", default-features = false, features = ["cpi"] }
 pinocchio-token = "0.5"
 pinocchio-system = "0.5"
-seam-common = { path = "../common" }
+seam-common = { path = "./common" }
 
 # Enable curve25519 for Address::create_program_address on host builds.
 # On target_os="solana" this is provided by the runtime syscall.

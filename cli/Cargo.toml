@@ -7,7 +7,7 @@ description = "SEAM Protocol CLI tools — initializer and miner"
 license = "MIT"
 
 [dependencies]
-seam-common = { path = "../common" }
+seam-common = { path = "../program/common" }
 solana-sdk = "3"
 solana-rpc-client = "3"
 solana-cli-config = "3"
