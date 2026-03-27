@@ -92,11 +92,11 @@ fn main() {
 
     // Check deployer balance
     let balance = client.get_balance(&payer.pubkey()).unwrap_or(0);
-    let required_sol = 3_000_000_000u64; // ~3 SOL minimum for all account creation
+    let required_sol = 500_000_000u64; // ~0.5 SOL minimum for all account creation
     println!("\n  Deployer balance: {} SOL", balance as f64 / 1e9);
     if balance < required_sol {
         eprintln!(
-            "ERROR: Need at least ~3 SOL for initialization. Have {:.4} SOL",
+            "ERROR: Need at least ~0.5 SOL for initialization. Have {:.4} SOL",
             balance as f64 / 1e9
         );
         std::process::exit(1);
