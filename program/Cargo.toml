@@ -1,0 +1,43 @@
+[package]
+name = "seam"
+version = "0.1.0"
+edition = "2021"
+description = "SEAM Protocol — Proof of Spam mining token on Solana"
+license = "MIT"
+repository = "https://github.com/seam-protocol/seam-protocol"
+
+# Required by solana-verify for pinocchio programs that don't depend on
+# solana-program. Tells the Docker build which Solana CLI version to use.
+[package.metadata.solana]
+program-id = "SEAMoEpc4YkQM8cajQnWT85NMx3AajQW5dPNJKkoDfM"
+
+[dependencies]
+pinocchio = { version = "0.10", default-features = false, features = ["cpi"] }
+pinocchio-token = "0.5"
+pinocchio-system = "0.5"
+seam-common = { path = "../common" }
+
+# Enable curve25519 for Address::create_program_address on host builds.
+# On target_os="solana" this is provided by the runtime syscall.
+solana-address = { version = "2.0", features = ["curve25519"] }
+
+[dev-dependencies]
+mollusk-svm = "0.11"
+mollusk-svm-programs-token = "0.11"
+solana-sdk = "=3.0.0"
+spl-token-interface = "2"
+solana-program-pack = "=3.0.0"
+solana-program-option = "3"
+
+[lib]
+name = "seam"
+crate-type = ["cdylib", "lib"]
+
+[profile.release]
+# CRITICAL: checked arithmetic in release builds.
+# This program is non-upgradeable — overflow bugs are permanent.
+overflow-checks = true
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true

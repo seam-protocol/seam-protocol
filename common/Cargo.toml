@@ -1,0 +1,13 @@
+[package]
+name = "seam-common"
+version = "0.1.0"
+edition = "2021"
+repository = "https://github.com/seam-protocol/seam-protocol"
+description = "SEAM Protocol — shared constants and types"
+license = "MIT"
+
+# No dependencies — this crate is pure constants. It must compile for
+# both BPF (on-chain) and native (CLI) targets without pulling in any
+# framework-specific code.
+[dependencies]
+

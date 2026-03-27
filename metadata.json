@@ -1,0 +1,16 @@
+{
+  "name": "SEAM",
+  "symbol": "SEAM",
+  "description": "Deflationary Proof of Spam mining token on Solana. Every slot, miners compete to land at floor(N/2). Winner earns 70%, resolver earns 30%. Supply halves annually. Non-upgradeable. No pre-mine.",
+  "image": "https://static.seamprotocol.xyz/logo.png",
+  "external_url": "https://seamprotocol.xyz",
+  "properties": {
+    "category": "currency",
+    "creators": []
+  },
+  "extensions": {
+    "website": "https://seamprotocol.xyz",
+    "twitter": "https://x.com/seamprotocol",
+    "github": "https://github.com/seam-protocol/seam-protocol"
+  }
+}

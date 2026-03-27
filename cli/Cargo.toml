@@ -1,0 +1,62 @@
+[package]
+name = "seam-cli"
+version = "0.1.0"
+edition = "2021"
+repository = "https://github.com/seam-protocol/seam-protocol"
+description = "SEAM Protocol CLI tools — initializer and miner"
+license = "MIT"
+
+[dependencies]
+seam-common = { path = "../common" }
+solana-sdk = "3"
+solana-rpc-client = "3"
+solana-cli-config = "3"
+solana-commitment-config = "3"
+solana-compute-budget-interface = "3"
+solana-rpc-client-api = "3"
+clap = { version = "4", features = ["derive"] }
+bs58 = "0.5"
+
+[[bin]]
+name = "seam-init"
+path = "src/bin/init.rs"
+
+[[bin]]
+name = "seam-mine"
+path = "src/bin/mine.rs"
+
+[[bin]]
+name = "seam-mine-fast"
+path = "src/bin/mine-fast.rs"
+
+[[bin]]
+name = "seam-status"
+path = "src/bin/status.rs"
+
+[[bin]]
+name = "seam-resolve"
+path = "src/bin/resolve.rs"
+
+[[bin]]
+name = "seam-expand"
+path = "src/bin/expand.rs"
+
+[[bin]]
+name = "seam-claim"
+path = "src/bin/claim.rs"
+
+[[bin]]
+name = "seam-claim-on-behalf"
+path = "src/bin/claim-on-behalf.rs"
+
+[[bin]]
+name = "seam-sweep"
+path = "src/bin/sweep.rs"
+
+[[bin]]
+name = "seam-claim-bot"
+path = "src/bin/claim-bot.rs"
+
+[[bin]]
+name = "seam-grind-seed"
+path = "src/bin/grind-seed.rs"
